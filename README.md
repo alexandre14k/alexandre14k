@@ -14,7 +14,7 @@
 
 | Language | Guidelines |
 |---|---|
-| 🇬🇧 EN | >1k followers + following? Increased ban risk. No bots. Humans only. |
+| 🇬🇧 EN | >1k followers + following >1k? Increased ban risk. No bots. Humans only. |
 | 🇩🇪 DE | >1k Follower + folgt >1k? Erhöhtes Bannrisiko. Keine Bots. Nur Menschen. |
 | 🇫🇷 FR | >1k abonnés + suit >1k comptes ? Risque accru de bannissement. Pas de bots. Humains uniquement. |
 | 🇮🇹 IT | >1k follower + segue >1k account? Maggior rischio di ban. No bot. Solo persone reali. |
