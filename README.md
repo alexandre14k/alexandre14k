@@ -24,4 +24,7 @@
 
 For collaboration inquiries, please contact me via [alexander14k28@gmail.com](mailto:alexander14k28@gmail.com).
 
+---
+## 📊 Statistics
+
 ![Visitors](https://api.visitorbadge.io/api/VisitorHit?user=alexandre14k&repo=https://github.com/alexandre14k&label=Views&labelColor=%23555555&countColor=%23007EC6)
